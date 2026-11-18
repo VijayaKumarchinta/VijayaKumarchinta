@@ -94,15 +94,15 @@ I enjoy understanding how software behaves beyond the happy path: validation, fa
 
 **Programming Languages**
 
-<img src="https://skillicons.dev/icons?i=python,js,java" alt="Python, JavaScript and Java" />
+<img src="https://skillicons.dev/icons?i=python,js,java" alt="Python, JavaScript" />
 
 **Backend & Databases**
 
-<img src="https://skillicons.dev/icons?i=flask,django,fastapi,postgres,mysql" alt="Flask, Django, FastAPI, PostgreSQL and MySQL" />
+<img src="https://skillicons.dev/icons?i=flask,django,fastapi,postgres,mysql" alt="Flask, PostgreSQL" />
 
 **Frontend & Development Tools**
 
-<img src="https://skillicons.dev/icons?i=vue,html,css,tailwind,vite,git,github,docker,postman,vscode" alt="Vue, HTML, CSS, Tailwind, Vite, Git, GitHub, Docker, Postman and VS Code" />
+<img src="https://skillicons.dev/icons?i=vue,html,css,tailwind,vite,git,github,postman,vscode" alt="Vue, HTML, CSS, Tailwind, Vite, Git, GitHub, Postman and VS Code" />
 
 </div>
 
