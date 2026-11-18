@@ -108,13 +108,13 @@ I enjoy understanding how software behaves beyond the happy path: validation, fa
 
 | Category | Technologies |
 |---|---|
-| Languages | Python, JavaScript, Java, SQL |
-| Backend | Flask, Django, FastAPI, REST APIs |
+| Languages | Python, JavaScript, SQL |
+| Backend | Flask, REST APIs |
 | Frontend | Vue 3, HTML, CSS, Tailwind CSS |
 | Databases | PostgreSQL, Cloudflare D1 |
 | Data Science | Pandas, NumPy, Scikit-learn |
 | IIoT | MQTT, Mosquitto, Paho, TLS/mTLS |
-| Tools | Git, GitHub Actions, Postman, Docker, VS Code |
+| Tools | Git, GitHub Actions, Postman, VS Code |
 
 ## `$ ./education`
 
