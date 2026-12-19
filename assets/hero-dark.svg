@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="250" viewBox="0 0 720 250" role="img" aria-labelledby="title desc">
+  <title id="title">Vijayakumar Chinta</title>
+  <desc id="desc">Backend Developer building reliable APIs, data pipelines and IIoT systems. Open to opportunities in Hyderabad, India.</desc>
+
+  <defs>
+    <clipPath id="frame">
+      <rect width="720" height="250" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="720" height="250" fill="#0F1317"/>
+    <rect x="0" y="0" width="6" height="250" fill="#35C79A"/>
+  </g>
+  <rect x="0.5" y="0.5" width="719" height="249" rx="12" fill="none" stroke="#5A6670"/>
+
+  <!-- Top metadata row -->
+  <text x="40" y="35" fill="#35C79A"
+        font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace"
+        font-size="16" font-weight="700">$ ./runbook --profile</text>
+  <text x="680" y="35" fill="#8B969F" text-anchor="end"
+        font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace"
+        font-size="13" letter-spacing="1.5">OVERVIEW / 01</text>
+  <path d="M40 53H680" stroke="#273038"/>
+
+  <!-- Identity -->
+  <text x="40" y="120" fill="#E8ECEF"
+        font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif"
+        font-size="56" font-weight="700">Vijayakumar Chinta</text>
+  <text x="40" y="157" fill="#8B969F"
+        font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif"
+        font-size="22">Backend Developer · APIs, data pipelines and IIoT systems</text>
+
+  <!-- Status row -->
+  <circle cx="45" cy="203" r="5" fill="#35C79A"/>
+  <text x="60" y="209" fill="#35C79A"
+        font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace"
+        font-size="20" font-weight="700">OPEN TO OPPORTUNITIES</text>
+  <text x="326" y="209" fill="#8B969F"
+        font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace"
+        font-size="18">HYDERABAD, IN</text>
+  <text x="680" y="209" fill="#8B969F" text-anchor="end"
+        font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace"
+        font-size="18">PYTHON / MQTT</text>
+</svg>
