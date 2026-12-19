@@ -2,6 +2,23 @@
   <title id="title">Vijayakumar Chinta</title>
   <desc id="desc">Backend Developer building reliable APIs, data pipelines and IIoT systems. Open to opportunities in Hyderabad, India.</desc>
 
+  <style>
+    .bg { fill: #0F1317; }
+    .frame { fill: none; stroke: #5A6670; }
+    .rule { stroke: #273038; }
+    .accent { fill: #35C79A; }
+    .muted { fill: #8B969F; }
+    .heading { fill: #E8ECEF; }
+    .mono { font-family: ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    .sans { font-family: system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .label { font-size: 13px; letter-spacing: 1.5px; }
+    .cmd { font-size: 16px; font-weight: 700; }
+    .title { font-size: 56px; font-weight: 700; }
+    .subtitle { font-size: 22px; }
+    .status { font-size: 20px; font-weight: 700; }
+    .detail { font-size: 18px; }
+  </style>
+
   <defs>
     <clipPath id="frame">
       <rect width="720" height="250" rx="12"/>
@@ -9,37 +26,23 @@
   </defs>
 
   <g clip-path="url(#frame)">
-    <rect width="720" height="250" fill="#0F1317"/>
-    <rect x="0" y="0" width="6" height="250" fill="#35C79A"/>
+    <rect class="bg" width="720" height="250"/>
+    <rect class="accent" x="0" y="0" width="6" height="250"/>
   </g>
-  <rect x="0.5" y="0.5" width="719" height="249" rx="12" fill="none" stroke="#5A6670"/>
+  <rect class="frame" x="0.5" y="0.5" width="719" height="249" rx="12"/>
 
   <!-- Top metadata row -->
-  <text x="40" y="35" fill="#35C79A"
-        font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace"
-        font-size="16" font-weight="700">$ ./runbook --profile</text>
-  <text x="680" y="35" fill="#8B969F" text-anchor="end"
-        font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace"
-        font-size="13" letter-spacing="1.5">OVERVIEW / 01</text>
-  <path d="M40 53H680" stroke="#273038"/>
+  <text class="mono cmd accent" x="40" y="35">$ ./runbook --profile</text>
+  <text class="mono label muted" x="680" y="35" text-anchor="end">OVERVIEW / 01</text>
+  <path class="rule" d="M40 53H680"/>
 
   <!-- Identity -->
-  <text x="40" y="120" fill="#E8ECEF"
-        font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif"
-        font-size="56" font-weight="700">Vijayakumar Chinta</text>
-  <text x="40" y="157" fill="#8B969F"
-        font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif"
-        font-size="22">Backend Developer · APIs, data pipelines and IIoT systems</text>
+  <text class="sans title heading" x="40" y="120">Vijayakumar Chinta</text>
+  <text class="sans subtitle muted" x="40" y="157">Backend Developer · APIs, data pipelines and IIoT systems</text>
 
   <!-- Status row -->
-  <circle cx="45" cy="203" r="5" fill="#35C79A"/>
-  <text x="60" y="209" fill="#35C79A"
-        font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace"
-        font-size="20" font-weight="700">OPEN TO OPPORTUNITIES</text>
-  <text x="326" y="209" fill="#8B969F"
-        font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace"
-        font-size="18">HYDERABAD, IN</text>
-  <text x="680" y="209" fill="#8B969F" text-anchor="end"
-        font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace"
-        font-size="18">PYTHON / MQTT</text>
+  <circle class="accent" cx="45" cy="203" r="5"/>
+  <text class="mono status accent" x="60" y="209">OPEN TO OPPORTUNITIES</text>
+  <text class="mono detail muted" x="326" y="209">HYDERABAD, IN</text>
+  <text class="mono detail muted" x="680" y="209" text-anchor="end">PYTHON / MQTT</text>
 </svg>
